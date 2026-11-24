@@ -10,7 +10,7 @@
   <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 </p>
 
-Oxylabs [1688 Scraper](https://oxylabs.io/products/scraper-api/ecommerce/1688?utm_source=github&utm_medium=repositories&utm_campaign=product) (part of Web Scraper API) is a real-time data gathering solution that uses a fast-adapting infrastructure for effortless 1668 product data extraction. It combines **automated proxy management, web data access, and parsing** to collect structured data from any public website at scale.
+Oxylabs [1688 Scraper](https://oxylabs.io/products/scraper-api/ecommerce/1688?utm_source=github&utm_medium=repositories&utm_campaign=product) (part of Web Scraper API) is a real-time data gathering solution that uses a fast-adapting infrastructure for effortless 1688 product data extraction. It combines **automated proxy management, web data access, and parsing** to collect structured data from any public website at scale.
 
 This brief guide showcases how the 1688 Scraper works, along with code examples to help you better understand how to use it hassle-free.
 
